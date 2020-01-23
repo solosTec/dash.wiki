@@ -11,7 +11,7 @@
 ```
 
 # Response
-## Bulk Response
+## Bulk Response Gateway Configuration Data 
 ```json
 {
     "cmd": "load",
@@ -55,3 +55,6 @@
     "show": false
 }
 ```
+
+Note: Operational inserts don't contain a **load **message.
+
