@@ -34,6 +34,18 @@
 }
 ```
 
+## Query IP-T Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "81490D0600FF",
+    "gw": [ "f72f7307-40e6-483b-8106-115290f8f1fe" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
 
@@ -111,6 +123,8 @@ Note: Operational inserts don't contain a **load **message.
 ```
 
 ## Response Gateway Status (GetProcParameterRequest)
+
+```json
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -132,3 +146,41 @@ Note: Operational inserts don't contain a **load **message.
         }
     }
 }
+```
+
+## Response IP-T Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "81490D0700FF",
+    "rec": {
+        "srv": "00:15:3b:02:17:74",
+        "gw": "f72f7307-40e6-483b-8106-115290f8f1fe",
+        "values": {
+            "0080800003FF": false,
+            "0080800004FF": {},
+            "814827320601": 1,
+            "814831320201": 3,
+            "81490D070001": {
+                "814917070001": "192.168.1.21",
+                "814919070001": 26862,
+                "81491A070001": 26862,
+                "8149633C0101": "LSMTest3",
+                "8149633C0201": "LSMTest3",
+                "idx": 1
+            },
+            "81490D070002": {
+                "814917070002": "192.168.1.21",
+                "814919070002": 26862,
+                "81491A070002": 26863,
+                "8149633C0102": "LSMTest3",
+                "8149633C0202": "LSMTest3",
+                "idx": 2
+            },
+            "idx": 255
+        }
+    }
+}
+```
