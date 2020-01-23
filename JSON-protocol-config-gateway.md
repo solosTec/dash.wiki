@@ -58,6 +58,18 @@
 }
 ```
 
+## Query Memory/Storage Usage (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "0080800010FF",
+    "gw": [ "ec563e58-f0d6-4d6a-8a13-63f639f6c9a7" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
 
@@ -247,6 +259,24 @@ Note: Operational inserts don't contain a **load **message.
                 "8181C7820A01": "VMET-1KW-221-1F0",
                 "8181C7820A02": "3894517"
             }
+        }
+    }
+}
+```
+
+## Response Memory/Storage Usage (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "0080800010FF",
+    "rec": {
+        "srv": "00:15:3b:02:23:b3",
+        "gw": "ec563e58-f0d6-4d6a-8a13-63f639f6c9a7",
+        "values": {
+            "0080800011FF": 40,
+            "0080800012FF": 0
         }
     }
 }
