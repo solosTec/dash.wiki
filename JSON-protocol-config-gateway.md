@@ -70,6 +70,32 @@
 }
 ```
 
+## Query wireless M-Bus Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "0080800010FF",
+    "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "params": { "params": null }
+}
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "81060F0600FF",
+    "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "params": { "params": null }
+}
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "8106190700FF",
+    "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
 
@@ -277,6 +303,45 @@ Note: Operational inserts don't contain a **load **message.
         "values": {
             "0080800011FF": 40,
             "0080800012FF": 0
+        }
+    }
+}
+```
+
+## Response wireless M-Bus Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "0080800010FF",
+    "rec": {
+        "srv": "00:15:3b:02:29:7e",
+        "gw": "bd065994-fe7b-4985-b2ab-d9d64082ecfe",
+        "values": {
+            "0080800011FF": 25,
+            "0080800012FF": 0
+        }
+    }
+}
+{
+    "cmd": "modify",
+    "channel": "config.gateway",
+    "key": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "value": { "mbus": "" }
+}
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "81060F0600FF",
+    "rec": {
+        "srv": "00:15:3b:02:29:7e",
+        "gw": "bd065994-fe7b-4985-b2ab-d9d64082ecfe",
+        "values": {
+            "810600000100": "RC1180-MBUS3",
+            "810600000300": "a815927472040131",
+            "810600020000": "3.08",
+            "8106000203FF": "2.00"
         }
     }
 }
