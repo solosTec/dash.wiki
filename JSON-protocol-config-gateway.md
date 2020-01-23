@@ -76,13 +76,6 @@
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
-    "channel": "0080800010FF",
-    "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
-    "params": { "params": null }
-}
-{
-    "cmd": "com:sml",
-    "msgType": "GetProcParameterRequest",
     "channel": "81060F0600FF",
     "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
     "params": { "params": null }
@@ -92,6 +85,18 @@
     "msgType": "GetProcParameterRequest",
     "channel": "8106190700FF",
     "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "params": { "params": null }
+}
+```
+
+## Query IEC Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "8181C79300FF",
+    "gw": [ "2c0fc607-95d6-4843-a8d5-fec087780447" ],
     "params": { "params": null }
 }
 ```
@@ -312,19 +317,6 @@ Note: Operational inserts don't contain a **load **message.
 
 ```json
 {
-    "cmd": "update",
-    "channel": "GetProcParameterRequest",
-    "section": "0080800010FF",
-    "rec": {
-        "srv": "00:15:3b:02:29:7e",
-        "gw": "bd065994-fe7b-4985-b2ab-d9d64082ecfe",
-        "values": {
-            "0080800011FF": 25,
-            "0080800012FF": 0
-        }
-    }
-}
-{
     "cmd": "modify",
     "channel": "config.gateway",
     "key": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
@@ -342,6 +334,44 @@ Note: Operational inserts don't contain a **load **message.
             "810600000300": "a815927472040131",
             "810600020000": "3.08",
             "8106000203FF": "2.00"
+        }
+    }
+}
+```
+
+## Response IEC Configuration (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "8181C79300FF",
+    "rec": {
+        "srv": "00:15:3b:01:ec:46",
+        "gw": "2c0fc607-95d6-4843-a8d5-fec087780447",
+        "values": {
+            "8181C79301FF": true,
+            "8181C79302FF": 60,
+            "8181C79303FF": 3,
+            "8181C79304FF": 200,
+            "8181C79305FF": 5000,
+            "8181C79306FF": 10240,
+            "8181C79308FF": 2,
+            "8181C79309FF": [
+                {
+                    "8181C7930AFF": "04045057",
+                    "8181C7930BFF": 9600,
+                    "8181C7930CFF": "04045057",
+                    "nr": 1
+                },
+                {
+                    "8181C7930AFF": "04365663",
+                    "8181C7930BFF": 300,
+                    "8181C7930CFF": "04365663",
+                    "nr": 2
+                }
+            ],
+            "8181C79310FF": true
         }
     }
 }
