@@ -22,6 +22,18 @@
 }
 ```
 
+## Query Gateway Status (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "810060050000",
+    "gw": [ "2c0fc607-95d6-4843-a8d5-fec087780447" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
 
@@ -97,3 +109,26 @@ Note: Operational inserts don't contain a **load **message.
     }
 }
 ```
+
+## Response Gateway Status (GetProcParameterRequest)
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "810060050000",
+    "rec": {
+        "srv": "00:15:3b:01:ec:46",
+        "gw": "2c0fc607-95d6-4843-a8d5-fec087780447",
+        "values": {
+            "word": {
+                "AUTHORIZED_IPT": true,
+                "EXT_IF_AVAILABLE": true,
+                "FATAL_ERROR": false,
+                "MBUS_IF_AVAILABLE": true,
+                "NO_TIMEBASE": false,
+                "OUT_OF_MEMORY": false,
+                "PLC_AVAILABLE": false,
+                "SERVICE_IF_AVAILABLE": true
+            }
+        }
+    }
+}
