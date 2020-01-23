@@ -46,6 +46,18 @@
 }
 ```
 
+## Query Firmware Versions (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "8181C78201FF",
+    "gw": [ "2c0fc607-95d6-4843-a8d5-fec087780447" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
 
@@ -180,6 +192,61 @@ Note: Operational inserts don't contain a **load **message.
                 "idx": 2
             },
             "idx": 255
+        }
+    }
+}
+```
+
+## Response Firmware Versions (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "8181C78201FF",
+    "rec": {
+        "srv": "00:15:3b:01:ec:46",
+        "gw": "2c0fc607-95d6-4843-a8d5-fec087780447",
+        "values": {
+            "8181C78202FF": "8181c78253ff",
+            "8181C78203FF": "EMH",
+            "8181C78204FF": "0500153b01ec46",
+            "8181C78206FF": {
+                "8181C7820701": {
+                    "818100020000": "MILLNIUEM-FALCON-1.407_14232___11X022a",
+                    "8181C78208FF": "CURRENT VERSION",
+                    "8181C7820EFF": true,
+                    "idx": 1
+                },
+                "8181C7820702": {
+                    "818100020000": "MILLNIUEM-FALCON-1.405_14020002__X022a",
+                    "8181C78208FF": "FACTORY VERSION",
+                    "8181C7820EFF": false,
+                    "idx": 2
+                },
+                "8181C7820703": {
+                    "818100020000": "MILLNIUEM-FALCON-1.407_14232___11X022a",
+                    "8181C78208FF": "INSTALLATION [0]",
+                    "8181C7820EFF": true,
+                    "idx": 3
+                },
+                "8181C7820704": {
+                    "818100020000": "MILLNIUEM-FALCON-1.406_14132___18X022e",
+                    "8181C78208FF": "INSTALLATION [1]",
+                    "8181C7820EFF": false,
+                    "idx": 4
+                },
+                "8181C7820705": {
+                    "818100020000": "2.6.20.7 (#1 Fri Mar 30 12:25:42 CEST 2018)",
+                    "8181C78208FF": "KERNEL",
+                    "8181C7820EFF": true,
+                    "idx": 5
+                }
+            },
+            "8181C78209FF": {
+                "8181C7820A01": "VMET-1KW-221-1F0",
+                "8181C7820A02": "3894517"
+            }
         }
     }
 }
