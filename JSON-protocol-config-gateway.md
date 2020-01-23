@@ -10,8 +10,21 @@
 {"cmd":"subscribe","channel":"table.gateway.count"}
 ```
 
+## Query Meter Configuration Data (GetProcParameterRequest)
+
+```json
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "81811006FFFF",
+    "gw": [ "bd065994-fe7b-4985-b2ab-d9d64082ecfe" ],
+    "params": { "params": null }
+}
+```
+
 # Response
 ## Bulk Response Gateway Configuration Data 
+
 ```json
 {
     "cmd": "load",
@@ -30,7 +43,7 @@
             "ifData": "00:01:02:03:04:06",
             "ifService": "00:01:02:03:04:05",
             "made": "2019-02-22 20:48:08.00000000",
-            "manufacturer": "EMH",
+            "manufacturer": "SYL",
             "mbus": "mbus",
             "model": "EMH-VSES",
             "name": "LSMTest5",
@@ -58,3 +71,29 @@
 
 Note: Operational inserts don't contain a **load **message.
 
+## Response with Meter Configuration Data
+
+```
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "81811106FFFF",
+    "rec": {
+        "srv": "00:15:3b:02:29:7e",
+        "gw": "bd065994-fe7b-4985-b2ab-d9d64082ecfe",
+        "values": {
+            "818111060109": {
+                "010000090B00": "2020-01-23 20:21:21.75178000",
+                "8181C78202FF": "2d2d2d",
+                "8181C78204FF": "01-e61e-13090016-3c-07",
+                "maker": "SYL",
+                "mc": "CH0000019021118190579800000000000016000913",
+                "nr": 9,
+                "pk": [ "b6b03195-2309-4159-8cf4-6239be12d3be" ],
+                "serial": "16000913",
+                "type": 1
+            }
+        }
+    }
+}
+```
