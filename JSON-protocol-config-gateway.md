@@ -1,18 +1,18 @@
 # Requests
 ## Subscribe Gateway Configuration Data 
 
-```json
+```javascript
 {"cmd":"subscribe","channel":"config.gateway"}
 ```
 
 ## Subscribe Gateway Table Size
-```json
+```javascript
 {"cmd":"subscribe","channel":"table.gateway.count"}
 ```
 
 ## Query Meter Configuration Data (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -24,7 +24,7 @@
 
 ## Query Gateway Status (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -36,7 +36,7 @@
 
 ## Query IP-T Configuration (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -48,7 +48,7 @@
 
 ## Query Firmware Versions (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -60,7 +60,7 @@
 
 ## Query Memory/Storage Usage (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -72,7 +72,7 @@
 
 ## Query wireless M-Bus Configuration (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -91,7 +91,7 @@
 
 ## Query IEC Configuration (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "com:sml",
     "msgType": "GetProcParameterRequest",
@@ -152,7 +152,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response with Meter Configuration Data
 
-```
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -179,7 +179,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response Gateway Status (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -205,7 +205,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response IP-T Configuration (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -242,7 +242,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response Firmware Versions (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -297,7 +297,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response Memory/Storage Usage (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
@@ -341,7 +341,7 @@ Note: Operational inserts don't contain a **load **message.
 
 ## Response IEC Configuration (GetProcParameterRequest)
 
-```json
+```javascript
 {
     "cmd": "update",
     "channel": "GetProcParameterRequest",
