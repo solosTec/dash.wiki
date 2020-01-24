@@ -102,9 +102,12 @@
 ```
 
 # Response
+
+Note: Operational inserts don't contain a **load** message.
+
 ## Bulk Response Gateway Configuration Data 
 
-```json
+```javascript
 {
     "cmd": "load",
     "channel": "config.gateway",
@@ -147,8 +150,6 @@
     "show": false
 }
 ```
-
-Note: Operational inserts don't contain a **load **message.
 
 ## Response with Meter Configuration Data
 
