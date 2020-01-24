@@ -152,6 +152,7 @@ Note: Operational inserts don't contain a **load** message.
 ```
 
 ## Response with Meter Configuration Data
+### Example
 
 ```javascript
 {
@@ -177,6 +178,19 @@ Note: Operational inserts don't contain a **load** message.
     }
 }
 ```
+
+### Mapping to meter table
+
+* pk: rec.values.'8181110601NN'.pk[ 0 ]
+* nr: rec.values.'8181110601NN'.nr
+* ident: rec.values.'8181110601NN'.'8181C78204FF' (SML_CODES.CODE_SERVER_ID)
+* meter: rec.values.'8181110601NN'.serial
+* maker: rec.values.'8181110601NN'.maker,
+* lastSeen: rec.values.'8181110601NN'.'010000090B00' (SML_CODES.CURRENT_UTC)
+* type: rec.values.'8181110601NN'.type,
+* visible: -- depends from record type visible/active --
+* active: -- depends from record type visible/active --,
+* serverId: rec.srv
 
 ## Response Gateway Status (GetProcParameterRequest)
 
