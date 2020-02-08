@@ -407,6 +407,8 @@ Note: Operational inserts don't contain a **load** message.
 
 ## Response Access Rights (GetProcParameterRequest)
 
+"818181640106" is the meter ID.
+
 ```javascript
 {
     "cmd": "update",
