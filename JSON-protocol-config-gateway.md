@@ -101,6 +101,19 @@
 }
 ```
 
+## Query Access Rights (GetProcParameterRequest)
+
+```javascript
+{
+    "cmd": "com:sml",
+    "msgType": "GetProcParameterRequest",
+    "channel": "81818160FFFF",
+    "gw": [ "2c0fc607-95d6-4843-a8d5-fec087780447" ],
+    "params": { roleNr: 3, userNr: 1, meterNr: 6 }
+}
+```
+
+
 # Response
 
 Note: Operational inserts don't contain a **load** message.
@@ -391,3 +404,59 @@ Note: Operational inserts don't contain a **load** message.
     }
 }
 ```
+
+## Response Access Rights (GetProcParameterRequest)
+
+```javascript
+{
+    "cmd": "update",
+    "channel": "GetProcParameterRequest",
+    "section": "81818160FFFF",
+    "rec": {
+        "srv": "00:15:3b:02:29:80",
+        "gw": "95e1fd79-21ee-4d58-9dbf-db93f41e3946",
+        "values": {
+            "010000090B00": "2020-02-08 18:58:53.59297100",
+            "810060050000": 7,
+            "818181640106": "01e61e29436587bf03",
+            "8181C78201FF": 7,
+            "8181C78600FF": 7,
+            "8181C78610FF": 7,
+            "8181C78611FF": 7,
+            "8181C78612FF": 7,
+            "8181C78613FF": 7,
+            "8181C78614FF": 7,
+            "8181C78615FF": 7,
+            "8181C78616FF": 7,
+            "8181C78617FF": 7,
+            "8181C7861801": 3,
+            "8181C7861802": 6,
+            "8181C7861803": 7,
+            "8181C7861804": 7,
+            "8181C7861805": 7,
+            "8181C7861806": 7,
+            "8181C7861807": 7,
+            "8181C7861808": 7,
+            "8181C7861809": 7,
+            "8181C786180A": 7,
+            "8181C78618FF": 7,
+            "8181C78620FF": 7,
+            "8181C789E1FF": 7,
+            "8181C78A01FF": 7,
+            "990000000003": 7
+        }
+    }
+}
+```
+
+The value for access rights is 0 up to 7:
+
+| execute (X)  | write (W) | read (R) | value |
+| ------------ | --------- | -------- | ----- |
+| 0            | 0         | X        | 1     |
+| 0            | X         | 0        | 2     |
+| 0            | X         | X        | 3     |
+| X            | 0         | 0        | 4     |
+| X            | 0         | X        | 5     |
+| X            | X         | 0        | 6     |
+| X            | X         | X        | 7     |
