@@ -1,5 +1,5 @@
 # General
-The web application can communicate directly with the gateways that are connected to the IP-T master. The communication is organized in request/response pairs. The following are examples of what this might look like using JSON objects.
+The web application can communicate directly with the gateways that are connected to the IP-T master. The corresponding command is `com:sml`. The communication is organized in request/response pairs. The following are examples of what this might look like using JSON objects.
 
 # Requests
 ## Subscribe Gateway Configuration Data 
@@ -7,6 +7,15 @@ The web application can communicate directly with the gateways that are connecte
 ```javascript
 {"cmd":"subscribe","channel":"config.gateway"}
 ```
+
+After subscription of a channel, the client receives
+
+* insert
+* modify
+* clear and
+* delete 
+
+messages.
 
 ## Subscribe Gateway Table Size
 ```javascript
