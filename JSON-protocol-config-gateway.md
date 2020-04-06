@@ -1,3 +1,6 @@
+# General
+The web application can communicate directly with the gateways that are connected to the IP-T master. The communication is organized in request/response pairs. The following are examples of what this might look like using JSON objects.
+
 # Requests
 ## Subscribe Gateway Configuration Data 
 
