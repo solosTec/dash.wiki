@@ -12,8 +12,9 @@ After subscription of a channel, the client receives
 
 * insert
 * modify
-* clear and
+* clear 
 * delete 
+* load and
 
 messages.
 
